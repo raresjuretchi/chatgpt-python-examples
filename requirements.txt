@@ -1,2 +1,2 @@
-openai==3.48.0
+openai==3.53.0
 python-dotenv==1.2.4
